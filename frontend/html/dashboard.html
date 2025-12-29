@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="container">
+  <h2>Support Tickets</h2>
+  <button id="logoutBtn">Logout</button>
+  <h3>Create Ticket</h3>
+  <form id="ticketForm">
+    <input type="text" name="title" placeholder="Title" required>
+    <textarea name="description" placeholder="Description" required></textarea>
+    <select name="priority" required>
+      <option value="">Select Priority</option>
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+    <input type="text" name="assigned_to" placeholder="Assign to User ID" required>
+    <button type="submit">Create Ticket</button>
+  </form>
+  <h3>All Tickets</h3>
+  <div id="ticketsContainer"></div>
+</div>
+<script src="../js/tickets.js"></script>
+</body>
+</html>
